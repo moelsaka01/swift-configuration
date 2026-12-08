@@ -13,9 +13,10 @@ env:
 jobs:
   soundness:
     name: Soundness
-    uses: swiftlang/github-workflows/.github/workflows/soundness.yml@0.0.19
+    uses: moelsaka01/github-workflows/.github/workflows/soundness.yml@soundness-check-env-vars
     with:
       license_header_check_project_name: "SwiftConfiguration"
+      api_breakage_check_env_vars: '{"ENABLE_ALL_TRAITS":"1"}'
 
   unit-tests:
     name: Unit tests
