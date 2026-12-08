@@ -45,7 +45,7 @@ public final class YAMLSnapshot: Sendable {
     /// including byte decoding and secrets specification.
     public struct ParsingOptions: FileParsingOptions {
         /// A decoder of bytes from a string.
-        public var bytesDecoder: any ConfigBytesFromStringDecoder
+        public internal(set) var bytesDecoder: any ConfigBytesFromStringDecoder
 
         /// A specifier for determining which configuration values should be treated as secrets.
         public var secretsSpecifier: SecretsSpecifier<String, Void>
